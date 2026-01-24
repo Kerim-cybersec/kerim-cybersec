@@ -1,4 +1,3 @@
-![Cyber image](https://github.com/user-attachments/assets/7e95a195-f48d-4c8a-a4e6-d53beb136c56)
 ![github page](https://github.com/user-attachments/assets/1ab4ba4b-41e8-4b92-a592-8030415c7534)
 # Hello, I’m Kerim
 
