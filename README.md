@@ -2,7 +2,7 @@
 
 # Hello, I’m Kerim
 
-I am a Cyber Security Apprentice at an early stage of my professional career, gaining hands-on experience across various areas of cyber security.
+I am a Cyber Security Apprentice at an early stage of my professional career, gaining hands on experience across various areas of cyber security.
 
 This GitHub page documents my learning and shares the personal projects I work on independently alongside my role. The focus is on building a strong technical foundation, developing practical skills, and improving my approach to real-world security problems.
 
