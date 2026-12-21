@@ -1,6 +1,6 @@
 <img width="2172" height="724" alt="gitub" src="https://github.com/user-attachments/assets/b6eb1e3e-18cb-4218-a9f2-73510e84b888" />
 
-# Hello, I’m Kerim
+# Welcome, 
 
 I am a Cyber Security Apprentice at an early stage of my professional career, gaining hands on experience across various areas of cyber security.
 
