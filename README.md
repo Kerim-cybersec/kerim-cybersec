@@ -8,7 +8,7 @@ This GitHub page documents my learning and shares the personal projects I work o
 
 In the short term, my goal is to progress into a **Security Operations Centre** (SOC) role, where I can continue to build experience in monitoring, investigation, and response.
 
-Over the longer term, I aim to develop further into more specialised technical areas such as **threat hunting** or **penetration testing** as my skills and experience mature. This space will reflect my progression through that journey, including exercises, experiments, and projects that support my development.
+Over the longer term, I aim to develop further into more specialised technical areas such as **threat hunting** as my skills and experience mature. This space will reflect my progression through that journey, including exercises, experiments, and projects that support my development.
 
 ## Connect with me
 
