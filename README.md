@@ -1,4 +1,4 @@
-![github page](https://github.com/user-attachments/assets/1ab4ba4b-41e8-4b92-a592-8030415c7534)
+
 # Hello, I’m Kerim
 
 I am a Cyber Security Apprentice at an early stage of my professional career, gaining hands-on experience across various areas of cyber security.
